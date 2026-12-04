@@ -27,6 +27,7 @@ emotion_to_genre = {
     'hopeful': ['pop', 'inspirational', 'uplifting'],
     'content': ['soft rock', 'acoustic', 'country'],
     'romantic': ['pop', 'r&b', 'soul'],
+    'fun': ['funk','disco'],
 }
 
 # Function to recommend tracks based on emotion
